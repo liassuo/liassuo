@@ -13,6 +13,6 @@ Most of my work is in private company repositories. I build full stack systems u
 
 **Front end:** React, Angular, TypeScript, Tailwind CSS<br>
 **Back end:** Node.js, NestJS, Express<br>
-**Data:** PostgreSQL, Supabase
+**Data:** PostgreSQL
 
 <sub>In the header: step responses like the ones in my [control systems project](https://github.com/liassuo/controle-processos), and numbers from my [Linux device driver](https://github.com/liassuo/device-driver).</sub>
