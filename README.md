@@ -5,7 +5,7 @@
 
 I work at [TOP Construtora](https://topconstrutora.com/) and study Computer Engineering at PUC Goiás, in Brazil.
 
-[LinkedIn](https://www.linkedin.com/in/luiz-iassuo-b6549224a/) · [liassuo@gmail.com](mailto:liassuo@gmail.com)
+<a href="https://www.linkedin.com/in/luiz-iassuo-b6549224a/"><img src="assets/linkedin.svg" alt="" width="18" align="center"> LinkedIn</a> &nbsp;&nbsp; <a href="mailto:liassuo@gmail.com"><img src="assets/gmail.svg" alt="" width="18" align="center"> liassuo@gmail.com</a>
 
 ## Work
 
